@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+mcpguard-audit.jsonl
+mcpguard-pins.json
+mcpguard-report.html

@@ -1,0 +1,12 @@
+{
+  "default": "allow",
+  "tools": { "run_shell": { "action": "deny" } },
+  "allowed_paths": ["~/mcp-sandbox"],
+  "allowed_domains": ["example.com", "docs.python.org"],
+  "block_secrets": true,
+  "trifecta": {
+    "private":   ["read_file", "read_secret"],
+    "untrusted": ["fetch_page", "web_search"],
+    "outbound":  ["send_email"]
+  }
+}

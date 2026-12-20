@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpguard"
+version = "0.2.0"
+description = "Zero-dependency security proxy for MCP: tool poisoning, rug pulls, prompt injection, lethal-trifecta session guard, tamper-evident audit log."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["mcp", "llm-security", "prompt-injection", "ai-agents", "tool-poisoning"]
+dependencies = []
+
+[project.scripts]
+mcpguard = "mcpguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mcpguard.eval" = ["data/*.json"]

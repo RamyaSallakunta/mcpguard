@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "filesystem-guarded": {
+      "command": "mcpguard",
+      "args": ["proxy", "--name", "filesystem", "--policy", "/path/to/policy.json",
+               "--pins", "/path/to/pins.json", "--audit", "/path/to/audit.jsonl",
+               "--", "npx", "-y", "@modelcontextprotocol/server-filesystem", "/path/to/allowed/dir"]
+    }
+  }
+}
